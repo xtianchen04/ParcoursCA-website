@@ -28,6 +28,10 @@
       // For input placeholders
       if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
         el.placeholder = text
+      } else if (text.indexOf('<') !== -1) {
+        // Translation carries inline markup (e.g. <span> accent, required *)
+        // — render it as HTML so tags don't show as literal text.
+        el.innerHTML = text
       } else {
         // Preserve child elements (icons) — only update text nodes
         const hasChildren = el.children.length > 0
