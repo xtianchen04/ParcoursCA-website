@@ -58,3 +58,5 @@ Dernier commit : 12 nov. 2026, refonte « trois parcours ».
 ## Règles de travail
 - Ne jamais écrire de clé secrète, de jeton ou de mot de passe dans le dépôt.
 - Ne pas pousser sur `main` ni créer de PR sans demande explicite.
+
+> Reprise du projet (où c'est publié, services, état, comment relancer) : voir [REPRISE.md](REPRISE.md).
